@@ -1,4 +1,4 @@
-# Does not maintained anymore, use https://github.com/totallynotdot/vodka-linux-amd/tree/zen3 instead
+# It is no longer maintained, use https://github.com/totallynotdot/vodka-linux-amd/tree/zen3 instead
 
 VODKA (Linux + AMD Radeon & Zen 3 Edition)
 
